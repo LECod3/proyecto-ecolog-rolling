@@ -20,6 +20,7 @@ deletedAt: (Date, por defecto null).
 /src/config: Conexión a la base de datos.
 
 Fase 2 (Configuración Entorno): Configurar el entorno, la base de datos (MongoDB Atlas) y las dependencias. (No se permite usar IA en esta fase)
+modelos, conexion a la base de datos y rutas. probar y testear que todo funcione correctamente.
 
 ## Configuracion Entorno
 Documentacion: 
